@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <link rel="stylesheet" href="index_css.css">
+    <link rel="icon" type="image/png" sizes="16x16" href="ER NI.jpg">
+    <style>
+        * { box-sizing: border-box; }
+        @font-face{ font-family: "Fontname"; src: url('D-DIN-Bold.otf') format('OpenType'); }
+        @font-face{ font-family: "Fontname2"; src: url('D-DINExp.otf') format('OpenType'); }
+        @font-face{ font-family: "Fontnamecond"; src: url('D-DINCondensed.otf') format('OpenType'); }
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #0a0a0a;
+            font-family: 'Fontname';
+            overflow-x: hidden;
+        }
+        .header {
+            position: relative;
+            background-color: #000000;
+            width: 100%;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        #logo {
+            color: white;
+            text-decoration: none;
+            font-size: 2rem;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+        .logo-container { display: flex; flex-direction: column; }
+        .logo-tagline {
+            color: #666;
+            font-size: 0.6rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-family: 'Fontnamecond';
+        }
+        .social-right { display: flex; gap: 15px; align-items: center; }
+        .social-img { height: 30px; width: auto; transition: transform 0.2s; }
+        .social-img:hover { transform: scale(1.1); }
+        .tiktok-fix { filter: brightness(1.5) contrast(1.2); }
+        article {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            color: white;
+        }
+        .product-section {
+            display: flex;
+            width: 100%;
+            max-width: 1100px;
+            gap: 60px;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: flex-start;
+        }
+        .product-img-box { flex: 1.5; min-width: 350px; }
+        .product-img { width: 100%; object-fit: cover; border: 1px solid #222; }
+        .product-info-box {
+            flex: 1;
+            min-width: 350px;
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+        .Titre1 { font-size: 3.5rem; text-transform: uppercase; letter-spacing: 3px; margin: 0; }
+        .description-large {
+            font-family: 'Fontname2';
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #cccccc;
+        }
+        .side-info {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+            width: 100%;
+            gap: 30px;
+            margin-top: 10px;
+        }
+        .price { font-family: 'Fontnamecond'; font-size: 1.8rem; margin: 0; }
+        .design-btn {
+            padding: 12px 45px;
+            background-color: transparent;
+            color: white;
+            text-decoration: none;
+            font-size: 1.1rem;
+            border: 1px solid white;
+            letter-spacing: 2px;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+        }
+        .design-btn:hover { background-color: white; color: black; }
+        footer {
+            background-color: #000000;
+            color: #666;
+            text-align: center;
+            padding: 15px 0;
+            font-size: 0.65rem;
+            letter-spacing: 1px;
+            width: 100%;
+        }
+        @media (max-width: 768px) {
+            .product-section { flex-direction: column; align-items: center; }
+            .product-info-box { text-align: center; align-items: center; }
+            .side-info { justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+            <div class="logo-container">
+                <a href="index.html" id="logo">AC KART</a>
+                <span class="logo-tagline">By Nicolas Aubert</span>
+            </div>
+            <div class="social-right">
+                <a href="https://www.tiktok.com/@ac.nicolas.aubert" target="_blank"><img src="tiktoke.png" alt="TikTok" class="social-img tiktok-fix"></a>
+                <a class="hamburger-inner" id ="menu" href="#"></a>
+            </div>
+    </div>
+    <article>
+        <div class="product-section">
+            <div class="product-img-box">
+                <img src="first.jpeg" alt="Kart Republic" class="product-img">
+            </div>
+            <div class="product-info-box">
+                <div class="Titre1">Kart Republic</div>
+                <div class="description-large">
+                    Experience the pinnacle of karting performance with the Kart Republic KR2. This mod for Assetto Corsa translates Dino Chiesa's masterpiece into the virtual world with precision. Features include high-resolution textures, bespoke physics for authentic handling, and a high-revving engine model.
+                </div>
+                <div class="side-info">
+                    <p class="price">4.99 USD</p>
+                    <a href="#" class="design-btn">BUY</a>
+                </div>
+            </div>
+        </div>
+    </article>
+    <footer>
+        COPYRIGHT © 2026 AC KART - ALL RIGHTS RESERVED
+    </footer>
+</body>
+</html>
